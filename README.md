@@ -72,6 +72,27 @@ I'm a senior software engineer with more than ten years of production work acros
   </tr>
 </table>
 
+### NASA Apps
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://solaria.zenus.systems"><img src="assets/projects/solaria.png" alt="Solaria"></a>
+      <br><b><a href="https://github.com/Guillhermm/solaria">Solaria</a></b>
+      <br>Explore giant NASA images in the browser, with deep zoom and guided journeys. Began at NASA Space Apps 2025.
+      <br><a href="https://solaria.zenus.systems">Explore on the web</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://primeradiant.zenus.systems"><img src="assets/projects/prime-radiant.png" alt="Prime Radiant"></a>
+      <br><b><a href="https://github.com/Guillhermm/prime-radiant">Prime Radiant</a></b>
+      <br>A fire calendar for any area on Earth, joining NASA's MODIS and VIIRS records since 2000. Built for NASA Space Apps 2026.
+      <br><a href="https://primeradiant.zenus.systems">Explore on the web</a>
+    </td>
+  </tr>
+</table>
+
+Both made with [Kauê Melo](https://github.com/kauemelo01).
+
 ### Toolkit
 
 <p>
