@@ -50,38 +50,38 @@ I'm a senior software engineer with more than ten years of production work acros
       <br><a href="https://guillhermm.github.io/hardness-atlas/">Explore on the web</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://zenus.systems"><img src="assets/projects/zenus.png" alt="Zenus"></a>
+      <br><b><a href="https://github.com/Guillhermm/zenus">Zenus</a></b>
+      <br>A natural language shell for Linux: commands are checked against a typed schema before they run. Paused for now.
+      <br><a href="https://zenus.systems">Website</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://guillhermm.github.io/4d-2048/"><img src="assets/projects/4d-2048.png" alt="2048 4D"></a>
       <br><b><a href="https://github.com/Guillhermm/4d-2048">2048 4D</a></b>
       <br>2048 on a real four-dimensional board: the 16 vertices of a tesseract.
       <br><a href="https://guillhermm.github.io/4d-2048/">Play on the web</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://guillhermm.github.io/primes/"><img src="assets/projects/primes.png" alt="Primes"></a>
       <br><b><a href="https://github.com/Guillhermm/primes">Primes</a></b>
       <br>A 2048-style puzzle game built on prime numbers.
       <br><a href="https://guillhermm.github.io/primes/">Play on the web</a> · <a href="https://play.google.com/store/apps/details?id=io.github.guillhermm.twa">Google Play</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Guillhermm/plotdeck"><img src="assets/projects/plotdeck.png" alt="Plot deck"></a>
       <br><b><a href="https://github.com/Guillhermm/plotdeck">Plot deck</a></b>
       <br>Chrome extension: finds the equations on a page and plots them, with a slider per parameter.
       <br><a href="https://chromewebstore.google.com/detail/plot-deck/dfbabdkjmbgjkfmflhcfplnanonihaol">Chrome Web Store</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Guillhermm/summarizer"><img src="assets/projects/summarizer.png" alt="Summarizer"></a>
       <br><b><a href="https://github.com/Guillhermm/summarizer">Summarizer</a></b>
       <br>Chrome extension: triages an article before you read it, with its main argument, reading time, level and a verdict.
       <br><a href="https://chromewebstore.google.com/detail/summarizer/oiocenamnmoagllbgdagghmbgccdclck">Chrome Web Store</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://zenus.systems"><img src="assets/projects/zenus.png" alt="Zenus"></a>
-      <br><b><a href="https://github.com/Guillhermm/zenus">Zenus</a></b>
-      <br>A natural language shell for Linux: commands are checked against a typed schema before they run. Paused for now.
-      <br><a href="https://zenus.systems">Website</a>
     </td>
   </tr>
 </table>
